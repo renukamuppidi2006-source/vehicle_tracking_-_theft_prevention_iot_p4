@@ -1,0 +1,2 @@
+APP_TITLE = "Fleet AI SaaS Platform"
+REFRESH_INTERVAL = 3000
